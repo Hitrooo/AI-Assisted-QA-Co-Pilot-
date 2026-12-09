@@ -1,0 +1,32 @@
+name: AI-Assisted QA Co-Pilot CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-copilot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Unit Tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Execute Sample End-to-End QA Co-Pilot Pipeline
+        run: python -m src.cli run-all --stories data/sample_user_stories.json --defects data/sample_jira_defects.csv --out output
+
+      - name: Upload Generated QA Artifacts (Gherkin, RTM, RCA Brief)
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-copilot-artifacts
+          path: output/
+          retention-days: 14

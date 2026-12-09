@@ -1,0 +1,29 @@
+[
+  {
+    "id": "CRM-101",
+    "title": "Enterprise Lead Qualification with Executive Sponsor Approval",
+    "module": "D365 Sales Hub",
+    "description": "As a Sales Representative, I want high-value leads with budget >= $50,000 to require an Executive Sponsor Approval Code before saving so that enterprise deals follow compliance.",
+    "acceptance_criteria": [
+      "When Estimated Budget is >= 50000, the Executive Sponsor Approval Code field becomes visible and mandatory.",
+      "Saving a lead >= 50000 without an approval code displays a business rule validation error.",
+      "Qualifying a valid lead creates an Opportunity in the Develop BPF stage."
+    ]
+  },
+  {
+    "id": "CRM-102",
+    "title": "Automated Sales Order Sync to External ERP Billing",
+    "module": "Dataverse Integration",
+    "description": "As a System Integrator, I want won Opportunities converted to Sales Orders to sync fast to the external ERP billing system via OData v4 custom action and update status when invoiced.",
+    "acceptance_criteria": [
+      "Triggering new_SyncOrderToERP sends the order payload to ERP."
+    ]
+  },
+  {
+    "id": "CRM-103",
+    "title": "Customer Service Critical Case SLA Escalation",
+    "module": "D365 Customer Service",
+    "description": "As a Support Agent, I want Critical priority cases to automatically assign a 15-minute SLA target and escalate to Tier-2 when breached, ensuring user-friendly notifications.",
+    "acceptance_criteria": []
+  }
+]

@@ -1,0 +1,13 @@
+defect_id,summary,component,severity,priority,status,environment,root_cause_category,sprint,reopened_count
+BUG-401,OAuth 2.0 token refresh fails during peak ERP order sync,Dataverse Integration,Critical,P1,Resolved,UAT,Authentication/Config,Sprint 22,2
+BUG-402,Negative order total accepted by salesorders POST endpoint,Dataverse Integration,High,P1,Closed,QA,Missing Validation,Sprint 22,0
+BUG-403,Inbound ERP billing webhook drops status update on retry,Dataverse Integration,Critical,P1,Open,UAT,Integration/Timeout,Sprint 23,1
+BUG-404,Dataverse OData v4 pagination truncates accounts over 500 records,Dataverse Integration,High,P2,Resolved,UAT,API Logic,Sprint 23,1
+BUG-405,Executive Sponsor field stays hidden when budget pasted via clipboard,D365 Sales Hub,High,P2,Closed,QA,UI Business Rule,Sprint 22,0
+BUG-406,BPF stage does not advance from Develop to Propose on Safari,D365 Sales Hub,Medium,P2,Resolved,UAT,Cross-Browser UI,Sprint 23,0
+BUG-407,Lead qualification creates duplicate Opportunity on double click,D365 Sales Hub,Critical,P1,Open,UAT,Concurrency/State,Sprint 24,2
+BUG-408,Critical SLA timer defaults to 4 hours instead of 15 minutes,D365 Customer Service,Critical,P1,Resolved,UAT,Business Rule Config,Sprint 23,1
+BUG-409,Tier-2 escalation email flow fails for inactive queue owner,D365 Customer Service,High,P2,Open,UAT,Power Automate Flow,Sprint 24,0
+BUG-410,Non-admin user briefly sees Admin Audit button before redirect,Security & Roles,High,P1,Resolved,UAT,RBAC Enforcement,Sprint 24,0
+BUG-411,Telecom checkout cart promo code not applied after login redirect,Telecom E-Commerce,High,P2,Closed,Prod,Session/State,Sprint 22,1
+BUG-412,Order confirmation webhook timeout under 200 concurrent UAT users,Dataverse Integration,Critical,P1,Open,UAT,Integration/Timeout,Sprint 24,2

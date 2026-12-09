@@ -1,0 +1,3 @@
+# Core CLI & analytics run on Python 3.9+ standard library (zero required installs).
+# Optional packages for live Jira/LLM HTTP calls and pytest runner:
+pytest>=8.0.0
